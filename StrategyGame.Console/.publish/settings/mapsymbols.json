@@ -1,0 +1,23 @@
+﻿{
+  "Default": {
+    "Wood": "🌲",
+    "Stone": "⛰",
+    "Gold": "💰",
+    "Player": "🐎",
+    "Castle": "🏰",
+    "Monster": "👹",
+    "Wall": "█",
+    "Empty": " "
+  },
+  "Fallback": {
+    "Wood": "W",
+    "Stone": "S",
+    "Gold": "G",
+    "Player": "@",
+    "Castle": "!",
+    "Monster": "M",
+    "Wall": "#",
+    "Empty": " "
+  },
+  "UseMonospace": false
+}
